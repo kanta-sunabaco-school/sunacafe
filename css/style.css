@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:sans-serif;
+    background:#f6f0e8;
+    color:#4b3528;
+}
+
+header{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#8b5e3c;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#4b3528;
+}
+
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:30px;
+    padding:50px;
+}
+
+.hero h1{
+    font-size:64px;
+    color:#6a4429;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.btn{
+    background:#7a4f2b;
+    color:white;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:4px;
+    display:inline-block;
+}
+
+.news{
+    padding:50px;
+}
+
+.news-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.menu{
+    padding:50px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 20px;
+}
+
+.shop{
+    padding:50px;
+    text-align:center;
+}
+
+footer{
+    background:#6a4429;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ===================
+   お店について
+=================== */
+
+.about{
+    padding:40px 50px;
+}
+
+.about-card{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:25px;
+    align-items:center;
+}
+
+.about-text{
+    background:#f3ede5;
+    padding:30px;
+    border-radius:10px;
+}
+
+.about-text h2{
+    color:#8b5e3c;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:10px;
+    display:block;
+}
